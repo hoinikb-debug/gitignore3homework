@@ -1,14 +1,14 @@
-﻿
+﻿# Спосіб 1
 .env
 config.local.js
 node_modules/
 
-
+# Спосіб 2
 *.log
 temp/
 
-
+# Спосіб 3
 .DS_Store
 Thumbs.db
-.vscode/
+.vscode/*
 !.vscode/settings.json
