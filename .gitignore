@@ -1,14 +1,14 @@
-﻿# Спосіб 1: вручну
+﻿
 .env
 config.local.js
 node_modules/
 
-# Спосіб 2: через термінал
+
 *.log
 temp/
 
-# Спосіб 3: шаблон
+
 .DS_Store
 Thumbs.db
-.vscode/*
+.vscode/
 !.vscode/settings.json
